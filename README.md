@@ -29,7 +29,7 @@ SOC Research Externship   Quantitative Risk Metrics   Hackathon Organiser
 | [soc-paradox-sim](https://github.com/wellytg/soc-paradox-sim) | Simulates the SOC speed-quality paradox with the Goal-Coherence Matrix |
 | [SOC-Job-Task-Analyzer](https://github.com/wellytg/SOC-Job-Task-Analyzer) | Agentic LLM pipeline that classifies SOC duties from 49 job descriptions (>85% agreement). |
 | [digivault](https://github.com/wellytg/digivault) | OSINT profile construction and breach detection · Hurricane Hackathon 2026 |
-| [SPYN](https://github.com/wellytg/SPYN) | Smart People You Need · talent-matching MVP for the Hurricane Pitch competition · [Live demo](https://wellytg.github.io/SPYN/) (demo mode: AI answers are samples) |
+| [SPYN (earlier prototype)](https://github.com/wellytg/SPYN) | Smart People You Need · helps founders map who their venture is missing · began as a talent-matching MVP for the Hurricane Pitch competition; this repo is that earlier prototype · [Early demo](https://www.spynxai.com) (private pilot) |
 | [hacklahoma-dream-team](https://github.com/wellytg/hacklahoma-dream-team) | Team full-stack TypeScript project from Hacklahoma |
 
 ---
