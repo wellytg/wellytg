@@ -23,7 +23,7 @@ SOC Research Externship   Quantitative Risk Metrics   Hackathon Organiser
 
 | Repo | What it is |
 |---|---|
-| [Relief-Guard](https://github.com/wellytg/Relief-Guard) | IBM SkillsBuild AI Builders Challenge (North America, AI for Good), 2026: designed and directed ReliefGuard, a disaster relief aid map that checks incoming reports with IBM Granite and keeps scams and impostor status changes off the map. · [Demo video](https://youtu.be/hi6GXil3gSs) |
+| [Relief-Guard](https://github.com/wellytg/Relief-Guard) | IBM SkillsBuild AI Builders Challenge (North America, AI for Good), 2026: designed and directed ReliefGuard, a disaster relief aid map that checks incoming reports with IBM Granite and keeps scams and impostor status changes off the map. Submitted; did not place. · [Demo video](https://youtu.be/hi6GXil3gSs) |
 | [meta-hackathon-shadowfenced](https://github.com/wellytg/meta-hackathon-shadowfenced) | Meta Global AI Developer Hackathon (Indie track), 2026: designed and directed Shadowfenced, a local AI egress guard that blocks secrets and personal data before they reach AI tools and coding agents. |
 | [context-forge-hackathon](https://github.com/wellytg/context-forge-hackathon) | IBM TechXchange 2026 Dev Day Hackathon, 2026: designed and directed Context Forge, a role-bounded fleet security agent whose two independent gates stop device updates from escalating privileges. · [Demo video](https://youtu.be/z53_IAGWJXo) |
 | [soc-paradox-sim](https://github.com/wellytg/soc-paradox-sim) | Simulates the SOC speed-quality paradox with the Goal-Coherence Matrix |
