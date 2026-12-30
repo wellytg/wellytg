@@ -38,7 +38,7 @@ SOC Research Externship   Quantitative Risk Metrics   Hackathon Organiser
 
 Research frame: the Goal-Coherence Matrix (GCM), SOC performance optimisation through the coherence between the security posture goals an organisation sets and the outcomes its SOC measures.
 
-- [**Beyond Measuring Busyness: A Goal-Coherence Diagnostic for Auditing the Incentive Signal in Security Operations Center Performance Measurement**](https://hdl.handle.net/10125/114486) — 60th Hawaii International Conference on System Sciences (HICSS-60), January 2027
+- [**Beyond Measuring Busyness: A Goal-Coherence Diagnostic for Auditing the Incentive Signal in Security Operations Center Performance Measurement**](https://hdl.handle.net/10125/114486) — 60th Hawaii International Conference on System Sciences (HICSS-60), January 2027 · **Best Paper Award nominee, HICSS-60**
 - [**Measuring Strategy Coherence in Security Operations Centers: A Goal-Metric Mapping Framework**](https://aisel.aisnet.org/wisp2025/15/) — Pre-ICIS Workshop on Information Security & Privacy, Nashville (Dec 2025)
 - [**Mismatched SOCs: A Case Study of Cybersecurity Goal Incongruency Within an Academic SOC**](https://www.ndss-symposium.org/ndss-paper/auto-draft-555/) — Workshop on SOC Operations and Construction (WOSOC 2025), co-located with NDSS Symposium 2025, San Diego, CA
 
