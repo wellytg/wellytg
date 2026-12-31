@@ -23,9 +23,9 @@ SOC Research Externship   Quantitative Risk Metrics   Hackathon Organiser
 
 | Repo | What it is |
 |---|---|
-| [Relief-Guard](https://github.com/wellytg/Relief-Guard) | IBM SkillsBuild AI Builders Challenge (North America, AI for Good), 2026: designed and directed ReliefGuard, a disaster relief aid map that checks incoming reports with IBM Granite and keeps scams and impostor status changes off the map. Submitted; did not place. · [Demo video](https://youtu.be/hi6GXil3gSs) |
-| [meta-hackathon-shadowfenced](https://github.com/wellytg/meta-hackathon-shadowfenced) | Meta Global AI Developer Hackathon (Indie track), 2026: designed and directed Shadowfenced, a local AI egress guard that blocks secrets and personal data before they reach AI tools and coding agents. |
-| [context-forge-hackathon](https://github.com/wellytg/context-forge-hackathon) | IBM TechXchange 2026 Dev Day Hackathon, 2026: designed and directed Context Forge, a role-bounded fleet security agent whose two independent gates stop device updates from escalating privileges. · [Demo video](https://youtu.be/z53_IAGWJXo) |
+| [Relief-Guard](https://github.com/wellytg/Relief-Guard) | IBM SkillsBuild AI Builders Challenge (North America, AI for Good), 2026: developed ReliefGuard, a disaster relief aid map that checks incoming reports with IBM Granite and keeps scams and impostor status changes off the map. Submitted; did not place. · [Demo video](https://youtu.be/hi6GXil3gSs) |
+| [meta-hackathon-shadowfenced](https://github.com/wellytg/meta-hackathon-shadowfenced) | Meta Global AI Developer Hackathon (Indie track), 2026: developed Shadowfenced, a local AI egress guard that blocks secrets and personal data before they reach AI tools and coding agents. |
+| [context-forge-hackathon](https://github.com/wellytg/context-forge-hackathon) | IBM TechXchange 2026 Dev Day Hackathon, 2026: developed Context Forge, a role-bounded fleet security agent whose two independent gates stop device updates from escalating privileges. · [Demo video](https://youtu.be/z53_IAGWJXo) |
 | [soc-paradox-sim](https://github.com/wellytg/soc-paradox-sim) | Simulates the SOC speed-quality paradox with the Goal-Coherence Matrix |
 | [SOC-Job-Task-Analyzer](https://github.com/wellytg/SOC-Job-Task-Analyzer) | Agentic LLM pipeline that classifies SOC duties from 49 job descriptions (>85% agreement). |
 | [digivault](https://github.com/wellytg/digivault) | OSINT profile construction and breach detection · Hurricane Hackathon 2026 |
@@ -54,7 +54,7 @@ Training: `AWS Academy Cloud Foundations` &nbsp;·&nbsp; `Global Leadership Cert
 
 ### Community & Leadership
 
-`ISC2 Tulsa Metro Chapter — Secretary` &nbsp;·&nbsp; `NSBE (TU Chapter) — Senator` &nbsp;·&nbsp; `GSA (TU) — Event Coordinator; Senator 2025–2026` &nbsp;·&nbsp; `TU Cyber Fellow` &nbsp;·&nbsp; `Zimbabwe Institute of Engineers — Corporate Member` &nbsp;·&nbsp; `Meta Global AI Developer Hackathon 2026 — designed and directed Shadowfenced` &nbsp;·&nbsp; `IBM TechXchange 2026 Dev Day Hackathon — designed and directed Context Forge` &nbsp;·&nbsp; `IBM SkillsBuild AI Builders Challenge 2026 — designed and directed ReliefGuard` &nbsp;·&nbsp; `Global Game Jam 2025 & 2026`
+`ISC2 Tulsa Metro Chapter — Secretary` &nbsp;·&nbsp; `NSBE (TU Chapter) — Senator` &nbsp;·&nbsp; `GSA (TU) — Event Coordinator; Senator 2025–2026` &nbsp;·&nbsp; `TU Cyber Fellow` &nbsp;·&nbsp; `Zimbabwe Institute of Engineers — Corporate Member` &nbsp;·&nbsp; `Meta Global AI Developer Hackathon 2026 — developed Shadowfenced` &nbsp;·&nbsp; `IBM TechXchange 2026 Dev Day Hackathon — developed Context Forge` &nbsp;·&nbsp; `IBM SkillsBuild AI Builders Challenge 2026 — developed ReliefGuard` &nbsp;·&nbsp; `Global Game Jam 2025 & 2026`
 
 ---
 
