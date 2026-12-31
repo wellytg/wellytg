@@ -1,4 +1,4 @@
-# Wellington | SOC Analyst | Detection Engineer | Cybersecurity Researcher | PhD Candidate
+# Wellington | Security Operations | Detection Engineering | Applied Cybersecurity Research
 
 > *I research why SOCs fail — and then build the systems that make them work.*
 
